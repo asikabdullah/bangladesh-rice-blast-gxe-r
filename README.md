@@ -27,6 +27,17 @@ Genotype-by-Environment (GxE) interaction and Blast Favorable Index (BFI) analys
 
 Open `bangladesh_rice_blast_gxe_r.ipynb` in Google Colab (with R runtime) or a local Jupyter environment with `IRkernel` installed and run all cells.
 
+## Figures
+
+### 1. Boro Rice Blast Disease Progress Across 8 Bangladesh AEZs
+![Disease Progress](figures/fig1_cell3.png)
+
+### 2. GGE Biplot: Which-Won-Where & Mean vs. Stability (Boro Grain Yield)
+![GGE Biplot](figures/fig2_cell5.png)
+
+### 3. Bangladesh Multi-AEZ Boro Rice Blast Pressure & Top Varieties
+![Bangladesh AEZ Map](figures/fig3_cell5.png)
+
 ## License
 
 MIT License — see [LICENSE](LICENSE) for details.
