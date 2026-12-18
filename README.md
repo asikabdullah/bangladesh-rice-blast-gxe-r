@@ -1,11 +1,14 @@
-# Bangladesh Rice Blast GxE Analysis (R)
+# Bangladesh Rice Blast GxE Analysis (R & Streamlit)
 
-Genotype-by-Environment (GxE) interaction and Blast Favorable Index (BFI) analysis for rice blast disease across 8 Agro-Ecological Zones (AEZ) / BRRI research stations in Bangladesh, implemented in R.
+Genotype-by-Environment (GxE) interaction and Blast Favorable Index (BFI) analysis for rice blast disease across 8 Agro-Ecological Zones (AEZ) / BRRI research stations in Bangladesh, implemented in R and deployed as an interactive Streamlit dashboard.
+
+🌐 **Live Interactive Dashboard:** https://bangladesh-rice-blast.streamlit.app/
 
 ## Overview
 
 - **Notebook:** [`bangladesh_rice_blast_gxe_r.ipynb`](bangladesh_rice_blast_gxe_r.ipynb)
-- **Language:** R (Google Colab / Jupyter IRkernel)
+- **Streamlit App:** [`app.py`](app.py) (`requirements.txt` included)
+- **Language:** R (Google Colab / Jupyter IRkernel) & Python (Streamlit + Plotly)
 - **Weather Data Source:** [Open-Meteo Archive API](https://open-meteo.com/) (daily mean/min temperature, relative humidity, precipitation for Boro season)
 - **Stations Covered:**
   - Gazipur (BRRI HQ, AEZ-28 — Terrace)
